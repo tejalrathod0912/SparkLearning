@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# IDE/editor settings
+.idea/
+.vscode/
+
+# macOS
+.DS_Store
+
+# Spark
+derby.log
+metastore_db/
+spark-warehouse/
+checkpoint/
+checkpoints/
+
+# Logs and local outputs
+*.log
+*.out
