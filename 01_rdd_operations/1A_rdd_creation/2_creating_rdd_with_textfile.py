@@ -20,7 +20,7 @@ print(type(rdd_text_file)) #<class 'pyspark.core.rdd.RDD'>
 print(rdd_data) #['movie_id,movie,actor,year', '12,dhamaal,javed jafree,2007', '6,go goa gone,saif,2013', '8,Avengers,rdj,2008', '7,Joker,joaquin phoenix,2019']
 print(rdd_partitions) #[['movie_id,movie,actor,year', '12,dhamaal,javed jafree,2007', '6,go goa gone,saif,2013', '8,Avengers,rdj,2008', '7,Joker,joaquin phoenix,2019']]
 print(total_partitions) #1
-
+sc.stop()
 
 
 
